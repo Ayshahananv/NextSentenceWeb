@@ -1,0 +1,5567 @@
+[
+  {
+    "idx": 0,
+    "input": "hey what's up, just got back from",
+    "category": "casual_chat",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the most amazing vacation ever",
+        "latency": 334,
+        "input_tok": 353,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the gym and feeling great",
+        "latency": 814,
+        "input_tok": 312,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the gym and feeling pretty good",
+        "latency": 758,
+        "input_tok": 1324,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 1,
+    "input": "yeah I was thinking about going to",
+    "category": "casual_chat",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the beach this weekend",
+        "latency": 136,
+        "input_tok": 351,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the new cafe downtown",
+        "latency": 638,
+        "input_tok": 311,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "grab some lunch later today",
+        "latency": 672,
+        "input_tok": 1323,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 2,
+    "input": "so I finally watched that show and",
+    "category": "casual_chat",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "it was everything I",
+        "latency": 175,
+        "input_tok": 351,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "it was really good",
+        "latency": 654,
+        "input_tok": 311,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "it was even better than I expected",
+        "latency": 687,
+        "input_tok": 1323,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 3,
+    "input": "lol I just realized I forgot my",
+    "category": "casual_chat",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "phone at home again",
+        "latency": 194,
+        "input_tok": 351,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "wallet at home again",
+        "latency": 547,
+        "input_tok": 311,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "wallet at home again, smh",
+        "latency": 657,
+        "input_tok": 1323,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 4,
+    "input": "man it's been such a long",
+    "category": "casual_chat",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "tiring week already feeling exhausted",
+        "latency": 155,
+        "input_tok": 351,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "time since we last met",
+        "latency": 426,
+        "input_tok": 310,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "day, I can't wait to relax",
+        "latency": 758,
+        "input_tok": 1322,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 5,
+    "input": "have you ever been to",
+    "category": "questions",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "that new restaurant downtown",
+        "latency": 147,
+        "input_tok": 349,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "that new cafe downtown",
+        "latency": 445,
+        "input_tok": 309,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "that place during the summer months",
+        "latency": 656,
+        "input_tok": 1321,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 6,
+    "input": "what time does the meeting",
+    "category": "questions",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "start and who's attending",
+        "latency": 182,
+        "input_tok": 349,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "start tomorrow morning",
+        "latency": 796,
+        "input_tok": 309,
+        "output_tok": 3,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "start tomorrow morning at nine",
+        "latency": 682,
+        "input_tok": 1321,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 7,
+    "input": "did you hear about what happened",
+    "category": "questions",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "to the Johnson family yesterday",
+        "latency": 162,
+        "input_tok": 350,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "at the concert last night",
+        "latency": 426,
+        "input_tok": 310,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "at the event last night",
+        "latency": 1195,
+        "input_tok": 1322,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 8,
+    "input": "can you help me figure out",
+    "category": "questions",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "what's going on with",
+        "latency": 174,
+        "input_tok": 350,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "how to fix this",
+        "latency": 438,
+        "input_tok": 310,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "what I should do next with this project",
+        "latency": 825,
+        "input_tok": 1322,
+        "output_tok": 8,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 9,
+    "input": "when are you planning to",
+    "category": "questions",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "leave for the beach",
+        "latency": 141,
+        "input_tok": 349,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "meet up with everyone",
+        "latency": 447,
+        "input_tok": 309,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "leave for the trip tomorrow morning",
+        "latency": 567,
+        "input_tok": 1321,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 10,
+    "input": "I wanted to follow up regarding",
+    "category": "formal",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the status of my order",
+        "latency": 139,
+        "input_tok": 350,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the recent project update",
+        "latency": 554,
+        "input_tok": 310,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the meeting we had last week about",
+        "latency": 658,
+        "input_tok": 1322,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 11,
+    "input": "please let me know if you need",
+    "category": "formal",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "anything else from me",
+        "latency": 175,
+        "input_tok": 351,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "any help with the project",
+        "latency": 476,
+        "input_tok": 311,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "any further details or assistance",
+        "latency": 533,
+        "input_tok": 1323,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 12,
+    "input": "I am writing to inform you that",
+    "category": "formal",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "you have been selected",
+        "latency": 134,
+        "input_tok": 351,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "your appointment has been scheduled",
+        "latency": 552,
+        "input_tok": 311,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the project deadline has been moved up to",
+        "latency": 667,
+        "input_tok": 1323,
+        "output_tok": 10,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 13,
+    "input": "as per our previous conversation",
+    "category": "formal",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "we are going ahead",
+        "latency": 144,
+        "input_tok": 349,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "please review the attached document",
+        "latency": 473,
+        "input_tok": 309,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "I'll send over the documents by tomorrow",
+        "latency": 658,
+        "input_tok": 1321,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 14,
+    "input": "we would like to schedule a",
+    "category": "formal",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "meeting for next Wednesday",
+        "latency": 177,
+        "input_tok": 350,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "meeting for next Thursday",
+        "latency": 749,
+        "input_tok": 310,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "meeting to discuss the project details",
+        "latency": 592,
+        "input_tok": 1322,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 15,
+    "input": "I can't believe she actually",
+    "category": "emotional",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "said that to my face",
+        "latency": 136,
+        "input_tok": 350,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "did that yesterday",
+        "latency": 541,
+        "input_tok": 309,
+        "output_tok": 3,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "said that in front of everyone",
+        "latency": 613,
+        "input_tok": 1321,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 16,
+    "input": "I'm so happy that everything",
+    "category": "emotional",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "worked out perfectly fine",
+        "latency": 210,
+        "input_tok": 350,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "worked out in the end",
+        "latency": 513,
+        "input_tok": 309,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "worked out in the end",
+        "latency": 639,
+        "input_tok": 1321,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 17,
+    "input": "honestly I'm really worried about",
+    "category": "emotional",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "my mom's health situation",
+        "latency": 141,
+        "input_tok": 351,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "what's going to happen next",
+        "latency": 445,
+        "input_tok": 310,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "how everything's going to turn out",
+        "latency": 712,
+        "input_tok": 1322,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 18,
+    "input": "this is the best day of my",
+    "category": "emotional",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "life so far ever",
+        "latency": 133,
+        "input_tok": 351,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "life so far",
+        "latency": 492,
+        "input_tok": 311,
+        "output_tok": 3,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "life so far, I can't believe how lucky",
+        "latency": 528,
+        "input_tok": 1323,
+        "output_tok": 11,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 19,
+    "input": "it breaks my heart to see",
+    "category": "emotional",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "people struggling like that",
+        "latency": 142,
+        "input_tok": 350,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "people suffering without help",
+        "latency": 443,
+        "input_tok": 310,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "people suffering without help",
+        "latency": 468,
+        "input_tok": 1322,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 20,
+    "input": "bro that movie was lowkey",
+    "category": "slang_informal",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "hilarious I loved it",
+        "latency": 135,
+        "input_tok": 350,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "really good I loved",
+        "latency": 424,
+        "input_tok": 310,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "fire, I wasn't expecting that twist",
+        "latency": 645,
+        "input_tok": 1322,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 21,
+    "input": "ngl that was kinda sus when",
+    "category": "slang_informal",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "you said that to me",
+        "latency": 140,
+        "input_tok": 351,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "they suddenly left early",
+        "latency": 473,
+        "input_tok": 311,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "they suddenly left without saying anything",
+        "latency": 550,
+        "input_tok": 1323,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 22,
+    "input": "bruh I'm literally dead this is",
+    "category": "slang_informal",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the worst day ever",
+        "latency": 131,
+        "input_tok": 352,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "so funny I can't stop",
+        "latency": 470,
+        "input_tok": 311,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "so funny I can't even breathe",
+        "latency": 580,
+        "input_tok": 1323,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 23,
+    "input": "no cap that food was bussin",
+    "category": "slang_informal",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "one of the best",
+        "latency": 135,
+        "input_tok": 352,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "for real I can't",
+        "latency": 678,
+        "input_tok": 311,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "like I can't even lie about it",
+        "latency": 686,
+        "input_tok": 1323,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 24,
+    "input": "fr fr I was not expecting",
+    "category": "slang_informal",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "that kind of surprise",
+        "latency": 140,
+        "input_tok": 350,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "it to turn out like",
+        "latency": 499,
+        "input_tok": 310,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "you to show up so early today",
+        "latency": 683,
+        "input_tok": 1322,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 25,
+    "input": "let's meet at the coffee shop",
+    "category": "planning",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "at 2 o'clock tomorrow",
+        "latency": 133,
+        "input_tok": 351,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "around noon tomorrow",
+        "latency": 503,
+        "input_tok": 311,
+        "output_tok": 3,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "around 3 pm tomorrow then",
+        "latency": 1308,
+        "input_tok": 1323,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 26,
+    "input": "we need to finish the project by",
+    "category": "planning",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "Friday or we'll get fired",
+        "latency": 147,
+        "input_tok": 351,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the end of the day",
+        "latency": 897,
+        "input_tok": 311,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the end of this week to meet the",
+        "latency": 751,
+        "input_tok": 1323,
+        "output_tok": 9,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 27,
+    "input": "I'll pick you up at",
+    "category": "planning",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "seven oclock as usual",
+        "latency": 142,
+        "input_tok": 350,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "seven o'clock sharp",
+        "latency": 444,
+        "input_tok": 309,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "seven thirty tomorrow morning",
+        "latency": 618,
+        "input_tok": 1321,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 28,
+    "input": "we should book the flights before",
+    "category": "planning",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "prices go up again",
+        "latency": 137,
+        "input_tok": 350,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the prices go up",
+        "latency": 385,
+        "input_tok": 310,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "prices go up again soon",
+        "latency": 597,
+        "input_tok": 1322,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 29,
+    "input": "don't forget to bring the",
+    "category": "planning",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "tickets and my wallet",
+        "latency": 134,
+        "input_tok": 350,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "documents you need for",
+        "latency": 742,
+        "input_tok": 309,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "documents I asked for earlier",
+        "latency": 590,
+        "input_tok": 1321,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 30,
+    "input": "on my way",
+    "category": "short_fragment",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "to the store now",
+        "latency": 138,
+        "input_tok": 347,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "now just a few minutes",
+        "latency": 440,
+        "input_tok": 307,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "to meet you now, almost there",
+        "latency": 705,
+        "input_tok": 1319,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 31,
+    "input": "sounds good",
+    "category": "short_fragment",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "let's make plans tonight",
+        "latency": 143,
+        "input_tok": 346,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "see you then",
+        "latency": 562,
+        "input_tok": 306,
+        "output_tok": 3,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "I'll get started on that now",
+        "latency": 596,
+        "input_tok": 1318,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 32,
+    "input": "be right",
+    "category": "short_fragment",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "back soon I promise",
+        "latency": 223,
+        "input_tok": 346,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "back in a minute",
+        "latency": 925,
+        "input_tok": 306,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "back in a minute to finish",
+        "latency": 693,
+        "input_tok": 1318,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 33,
+    "input": "not sure",
+    "category": "short_fragment",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "what to do tonight",
+        "latency": 179,
+        "input_tok": 346,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "what to do next",
+        "latency": 448,
+        "input_tok": 306,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "what I should do next",
+        "latency": 700,
+        "input_tok": 1318,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 34,
+    "input": "running late",
+    "category": "short_fragment",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "going to be fired",
+        "latency": 138,
+        "input_tok": 346,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "will be there soon",
+        "latency": 576,
+        "input_tok": 306,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "but I'll be there soon.",
+        "latency": 591,
+        "input_tok": 1318,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 35,
+    "input": "best restaurants near",
+    "category": "search_like",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "my apartment downtown",
+        "latency": 222,
+        "input_tok": 347,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "me and my friends",
+        "latency": 652,
+        "input_tok": 307,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the park that serve vegan options",
+        "latency": 567,
+        "input_tok": 1319,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 36,
+    "input": "how to fix",
+    "category": "search_like",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "this stupid printer issue",
+        "latency": 142,
+        "input_tok": 347,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the broken screen quickly",
+        "latency": 606,
+        "input_tok": 307,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the issue with the software update",
+        "latency": 597,
+        "input_tok": 1319,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 37,
+    "input": "weather forecast for",
+    "category": "search_like",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "tomorrow and the weekend",
+        "latency": 145,
+        "input_tok": 347,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "tomorrow looks sunny",
+        "latency": 453,
+        "input_tok": 307,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the weekend looks promising with sunny skies",
+        "latency": 628,
+        "input_tok": 1319,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 38,
+    "input": "cheap flights to",
+    "category": "search_like",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "Europe are really hard",
+        "latency": 157,
+        "input_tok": 347,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "paris are available now",
+        "latency": 547,
+        "input_tok": 307,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "Europe next summer for sure",
+        "latency": 554,
+        "input_tok": 1319,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 39,
+    "input": "top rated movies",
+    "category": "search_like",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "on Netflix right now",
+        "latency": 165,
+        "input_tok": 347,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "this year include",
+        "latency": 587,
+        "input_tok": 307,
+        "output_tok": 3,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "that you should definitely check out",
+        "latency": 1132,
+        "input_tok": 1319,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 40,
+    "input": "the meeting is scheduled for",
+    "category": "numbers_dates",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "Wednesday at two o'clock",
+        "latency": 213,
+        "input_tok": 349,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "Monday at 10 am",
+        "latency": 670,
+        "input_tok": 309,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "next Tuesday at 3 pm",
+        "latency": 552,
+        "input_tok": 1321,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 41,
+    "input": "we need about 500 units of",
+    "category": "numbers_dates",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "product to meet demand",
+        "latency": 194,
+        "input_tok": 351,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the new product for",
+        "latency": 657,
+        "input_tok": 311,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the new product by next month",
+        "latency": 827,
+        "input_tok": 1323,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 42,
+    "input": "the price went up to $45 per",
+    "category": "numbers_dates",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "pound and it's ridiculous",
+        "latency": 194,
+        "input_tok": 352,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "item which is quite expensive",
+        "latency": 486,
+        "input_tok": 312,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "unit, which is pretty steep now",
+        "latency": 875,
+        "input_tok": 1324,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 43,
+    "input": "the flight departs at 6:30 am on",
+    "category": "numbers_dates",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the 12th of march",
+        "latency": 142,
+        "input_tok": 355,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "Saturday morning so I need",
+        "latency": 547,
+        "input_tok": 315,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "Tuesday morning and I need to be there",
+        "latency": 723,
+        "input_tok": 1327,
+        "output_tok": 9,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 44,
+    "input": "the deadline is January 31st and we",
+    "category": "numbers_dates",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "need to submit it online",
+        "latency": 139,
+        "input_tok": 353,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "must submit all documents",
+        "latency": 608,
+        "input_tok": 313,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "need to finalize all the reports by then",
+        "latency": 741,
+        "input_tok": 1325,
+        "output_tok": 8,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 45,
+    "input": "I don't think we should",
+    "category": "negation",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "spend that much money",
+        "latency": 187,
+        "input_tok": 350,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "go there without proper planning",
+        "latency": 933,
+        "input_tok": 309,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "rush into any decisions without thinking",
+        "latency": 664,
+        "input_tok": 1321,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 46,
+    "input": "she never really wanted to",
+    "category": "negation",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "get married in the first place",
+        "latency": 147,
+        "input_tok": 349,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "go out tonight anymore",
+        "latency": 609,
+        "input_tok": 309,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "admit how she felt about it",
+        "latency": 630,
+        "input_tok": 1321,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 47,
+    "input": "there's no way I'm going to",
+    "category": "negation",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "make it to the concert",
+        "latency": 210,
+        "input_tok": 352,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "missed the deadline again",
+        "latency": 614,
+        "input_tok": 311,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "missed the deadline again",
+        "latency": 1150,
+        "input_tok": 1323,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 48,
+    "input": "we can't just ignore the",
+    "category": "negation",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "problem and hope it goes",
+        "latency": 161,
+        "input_tok": 350,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "problem anymore it's getting",
+        "latency": 415,
+        "input_tok": 309,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "problem and hope it goes away",
+        "latency": 814,
+        "input_tok": 1321,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 49,
+    "input": "I haven't been able to",
+    "category": "negation",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "find a job yet",
+        "latency": 186,
+        "input_tok": 350,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "sleep well lately",
+        "latency": 589,
+        "input_tok": 309,
+        "output_tok": 3,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "find the time to finish it yet",
+        "latency": 1178,
+        "input_tok": 1321,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 50,
+    "input": "the reason I was late is",
+    "category": "incomplete_thought",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "because of traffic on",
+        "latency": 187,
+        "input_tok": 350,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "because of the traffic jam",
+        "latency": 803,
+        "input_tok": 310,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "because I got stuck in traffic for a",
+        "latency": 672,
+        "input_tok": 1322,
+        "output_tok": 9,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 51,
+    "input": "what I'm trying to say is",
+    "category": "incomplete_thought",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "that I really care",
+        "latency": 186,
+        "input_tok": 351,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "that we should meet",
+        "latency": 636,
+        "input_tok": 310,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "that I really appreciate your help",
+        "latency": 710,
+        "input_tok": 1322,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 52,
+    "input": "the thing about this situation is",
+    "category": "incomplete_thought",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "that nobody understands me",
+        "latency": 187,
+        "input_tok": 350,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "we need to stay calm",
+        "latency": 562,
+        "input_tok": 310,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "that I really didn't expect it to turn",
+        "latency": 622,
+        "input_tok": 1322,
+        "output_tok": 11,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 53,
+    "input": "the problem with that approach is",
+    "category": "incomplete_thought",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "it's not very scalable",
+        "latency": 140,
+        "input_tok": 350,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "it might not work well",
+        "latency": 731,
+        "input_tok": 310,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "it doesn't account for unexpected variables",
+        "latency": 577,
+        "input_tok": 1322,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 54,
+    "input": "so basically what happened was",
+    "category": "incomplete_thought",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "I was at the store",
+        "latency": 176,
+        "input_tok": 349,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "I forgot my keys",
+        "latency": 700,
+        "input_tok": 309,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "I just forgot to set the alarm",
+        "latency": 647,
+        "input_tok": 1321,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 55,
+    "input": "I went to the store yesterday. They were out of milk. The second store was",
+    "category": "multi_sentence",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "also out of bread",
+        "latency": 147,
+        "input_tok": 361,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "closed so I couldn't buy any",
+        "latency": 546,
+        "input_tok": 321,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "more stocked, so I grabbed some there",
+        "latency": 5442,
+        "input_tok": 1333,
+        "output_tok": 8,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 56,
+    "input": "We had a great time at the party. Everyone was dancing. The DJ played",
+    "category": "multi_sentence",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "some really good remixes",
+        "latency": 295,
+        "input_tok": 360,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "some really good songs all night",
+        "latency": 536,
+        "input_tok": 320,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "all my favorite songs, which made it even",
+        "latency": 1082,
+        "input_tok": 1332,
+        "output_tok": 10,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 57,
+    "input": "The interview went really well. They asked about my experience. I think they were",
+    "category": "multi_sentence",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "impressed with my background",
+        "latency": 175,
+        "input_tok": 360,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "impressed with my skills",
+        "latency": 597,
+        "input_tok": 320,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "impressed with my answers and enthusiasm",
+        "latency": 597,
+        "input_tok": 1332,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 58,
+    "input": "I tried the new restaurant downtown. The food was amazing. The only downside was",
+    "category": "multi_sentence",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the service was really slow",
+        "latency": 175,
+        "input_tok": 360,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the long wait to get seated",
+        "latency": 597,
+        "input_tok": 320,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "it was a bit noisy inside.",
+        "latency": 768,
+        "input_tok": 1332,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 59,
+    "input": "Traffic was terrible this morning. I left an hour early. Even with that I was",
+    "category": "multi_sentence",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "still stuck in traffic",
+        "latency": 213,
+        "input_tok": 361,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "still late for work",
+        "latency": 393,
+        "input_tok": 321,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "still almost late to work.",
+        "latency": 1062,
+        "input_tok": 1333,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 60,
+    "input": "Are you coming to the party tonight?",
+    "category": "question_complete",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "I'll be there around midnight",
+        "latency": 212,
+        "input_tok": 351,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "I might be there",
+        "latency": 520,
+        "input_tok": 311,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "I might, still not sure yet",
+        "latency": 665,
+        "input_tok": 1324,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 61,
+    "input": "Did you finish the report yet?",
+    "category": "question_complete",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "I still have a lot",
+        "latency": 175,
+        "input_tok": 350,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "Not yet, still working",
+        "latency": 476,
+        "input_tok": 310,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "Still working on the final details",
+        "latency": 488,
+        "input_tok": 1323,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 62,
+    "input": "How was your weekend?",
+    "category": "question_complete",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "pretty chill just relaxed",
+        "latency": 186,
+        "input_tok": 348,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "It was really relaxing",
+        "latency": 445,
+        "input_tok": 308,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "It was pretty relaxing, just hung out with",
+        "latency": 800,
+        "input_tok": 1321,
+        "output_tok": 10,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 63,
+    "input": "What are you doing for lunch?",
+    "category": "question_complete",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "I was thinking Subway",
+        "latency": 231,
+        "input_tok": 350,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "Thinking about grabbing some",
+        "latency": 554,
+        "input_tok": 310,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "Thinking about grabbing a sandwich or maybe sushi",
+        "latency": 1191,
+        "input_tok": 1323,
+        "output_tok": 8,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 64,
+    "input": "Can you send me the file?",
+    "category": "question_complete",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "over email asap please",
+        "latency": 234,
+        "input_tok": 350,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "I'll send it now",
+        "latency": 544,
+        "input_tok": 310,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "I'll send it over in a minute",
+        "latency": 689,
+        "input_tok": 1323,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 65,
+    "input": "Hi John, I hope this finds you well. I wanted to reach out because",
+    "category": "email_opening",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "I've been thinking about you",
+        "latency": 183,
+        "input_tok": 360,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "we need to discuss the project deadline",
+        "latency": 570,
+        "input_tok": 320,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "I have some updates on the project timeline",
+        "latency": 657,
+        "input_tok": 1332,
+        "output_tok": 8,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 66,
+    "input": "Dear team, Thank you for attending the meeting. As discussed, we need to",
+    "category": "email_opening",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "finalize the project timeline",
+        "latency": 169,
+        "input_tok": 360,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "submit the report by Friday",
+        "latency": 633,
+        "input_tok": 320,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "follow up on the action items by end",
+        "latency": 620,
+        "input_tok": 1332,
+        "output_tok": 11,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 67,
+    "input": "Hey Sarah, Hope you're doing great! I just wanted to",
+    "category": "email_opening",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "check in and see",
+        "latency": 168,
+        "input_tok": 357,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "check in and see how",
+        "latency": 607,
+        "input_tok": 316,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "check in and see how everything's going with",
+        "latency": 631,
+        "input_tok": 1328,
+        "output_tok": 11,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 68,
+    "input": "Good morning everyone, I'm writing to let you know that",
+    "category": "email_opening",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the office will be closed",
+        "latency": 222,
+        "input_tok": 356,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the meeting has been scheduled for",
+        "latency": 462,
+        "input_tok": 315,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the meeting has been rescheduled to tomorrow afternoon",
+        "latency": 986,
+        "input_tok": 1327,
+        "output_tok": 9,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 69,
+    "input": "Hi there, I saw your posting online and I'm interested in",
+    "category": "email_opening",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "learning more about the opportunity",
+        "latency": 308,
+        "input_tok": 357,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "learning more about the position",
+        "latency": 576,
+        "input_tok": 316,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "learning more about the position details.",
+        "latency": 650,
+        "input_tok": 1328,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 70,
+    "input": "Please let me know if you have any questions. Looking forward to",
+    "category": "email_closing",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "hearing back from you soon",
+        "latency": 173,
+        "input_tok": 357,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "your reply soon",
+        "latency": 640,
+        "input_tok": 317,
+        "output_tok": 3,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "hearing your feedback soon.",
+        "latency": 630,
+        "input_tok": 1329,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 71,
+    "input": "Thanks again for your help with this. I really appreciate",
+    "category": "email_closing",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "everything you've done for me",
+        "latency": 191,
+        "input_tok": 355,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "your support and understanding",
+        "latency": 394,
+        "input_tok": 315,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "your support and understanding during this process",
+        "latency": 1059,
+        "input_tok": 1327,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 72,
+    "input": "Let me know what you think. I'm happy to",
+    "category": "email_closing",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "make any changes now",
+        "latency": 241,
+        "input_tok": 355,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "help clarify anything",
+        "latency": 566,
+        "input_tok": 314,
+        "output_tok": 3,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "discuss it further whenever you're free",
+        "latency": 1075,
+        "input_tok": 1326,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 73,
+    "input": "I'll send over the documents by end of day. Please feel free to",
+    "category": "email_closing",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "review and let me know",
+        "latency": 173,
+        "input_tok": 359,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "reach out if you need anything",
+        "latency": 667,
+        "input_tok": 318,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "reach out if you need anything else",
+        "latency": 1207,
+        "input_tok": 1330,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 74,
+    "input": "Hope this helps! Don't hesitate to",
+    "category": "email_closing",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "reach out to me",
+        "latency": 183,
+        "input_tok": 352,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "reach out if you need",
+        "latency": 1012,
+        "input_tok": 311,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "reach out if you need anything else",
+        "latency": 608,
+        "input_tok": 1323,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 75,
+    "input": "So there I was, standing in the rain. The bus had already left and",
+    "category": "storytelling",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "I was completely soaked now",
+        "latency": 187,
+        "input_tok": 360,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "I was soaked and waiting for the next",
+        "latency": 658,
+        "input_tok": 320,
+        "output_tok": 9,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "I was soaked to the bone, wishing I",
+        "latency": 960,
+        "input_tok": 1332,
+        "output_tok": 13,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 76,
+    "input": "She opened the door slowly and peeked inside. The room was",
+    "category": "storytelling",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "completely empty except for shadows",
+        "latency": 204,
+        "input_tok": 357,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "dark and silent, with shadows lurking",
+        "latency": 405,
+        "input_tok": 317,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "dimly lit, with shadows dancing on the walls",
+        "latency": 707,
+        "input_tok": 1329,
+        "output_tok": 10,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 77,
+    "input": "We drove for hours without stopping. The sun was setting and",
+    "category": "storytelling",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "we finally reached the mountains",
+        "latency": 180,
+        "input_tok": 356,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the sky turned a beautiful shade",
+        "latency": 676,
+        "input_tok": 316,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the sky turned a fiery orange, casting long",
+        "latency": 742,
+        "input_tok": 1328,
+        "output_tok": 10,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 78,
+    "input": "He picked up the phone and stared at the message. It said",
+    "category": "storytelling",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "\"we need to talk now\"",
+        "latency": 252,
+        "input_tok": 357,
+        "output_tok": 8,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "\"Call me when you're free\"",
+        "latency": 428,
+        "input_tok": 317,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "\"Meet me at the usual spot\"",
+        "latency": 659,
+        "input_tok": 1329,
+        "output_tok": 8,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 79,
+    "input": "The old house at the end of the street always gave me",
+    "category": "storytelling",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the chills as a kid",
+        "latency": 178,
+        "input_tok": 356,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "creepy vibes late at night",
+        "latency": 502,
+        "input_tok": 316,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "creepy vibes whenever I passed by",
+        "latency": 483,
+        "input_tok": 1328,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 80,
+    "input": "I think the new policy is actually fair because it takes into account",
+    "category": "opinion",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the needs of everyone involved",
+        "latency": 173,
+        "input_tok": 357,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "everyone's needs and concerns",
+        "latency": 450,
+        "input_tok": 317,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "everyone's needs and circumstances more effectively",
+        "latency": 501,
+        "input_tok": 1329,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 81,
+    "input": "Honestly I don't understand why people still",
+    "category": "opinion",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "use plastic bags and straws",
+        "latency": 176,
+        "input_tok": 352,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "wait in line for hours",
+        "latency": 453,
+        "input_tok": 311,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "think that way when it's so obvious",
+        "latency": 631,
+        "input_tok": 1323,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 82,
+    "input": "The best part about working remotely is",
+    "category": "opinion",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "having more time to myself",
+        "latency": 249,
+        "input_tok": 351,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "being able to work from anywhere",
+        "latency": 546,
+        "input_tok": 311,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "being able to set my own schedule and",
+        "latency": 589,
+        "input_tok": 1323,
+        "output_tok": 10,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 83,
+    "input": "In my opinion the biggest problem with social media is",
+    "category": "opinion",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "how it affects mental health",
+        "latency": 177,
+        "input_tok": 354,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the spread of misinformation and",
+        "latency": 568,
+        "input_tok": 314,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the way it makes people compare themselves",
+        "latency": 403,
+        "input_tok": 1326,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 84,
+    "input": "I feel like this generation is actually more",
+    "category": "opinion",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "open minded and accepting",
+        "latency": 171,
+        "input_tok": 352,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "connected than ever before",
+        "latency": 590,
+        "input_tok": 312,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "aware of social issues than before",
+        "latency": 965,
+        "input_tok": 1324,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 85,
+    "input": "First preheat the oven to 350. Then take the",
+    "category": "instruction_giving",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "baking dish out of",
+        "latency": 172,
+        "input_tok": 356,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "batter and pour it into",
+        "latency": 558,
+        "input_tok": 316,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "batter and pour it into the pan evenly.",
+        "latency": 903,
+        "input_tok": 1328,
+        "output_tok": 10,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 86,
+    "input": "To get to my house, take the highway north. After the second exit",
+    "category": "instruction_giving",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "take a left turn",
+        "latency": 167,
+        "input_tok": 359,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "turn left onto Elm Street",
+        "latency": 480,
+        "input_tok": 319,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "turn left and follow the signs to the",
+        "latency": 677,
+        "input_tok": 1331,
+        "output_tok": 9,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 87,
+    "input": "Make sure you save the file first. Then click on",
+    "category": "instruction_giving",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the save button afterwards",
+        "latency": 170,
+        "input_tok": 355,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the save icon to secure",
+        "latency": 394,
+        "input_tok": 315,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the save button to confirm it's stored properly",
+        "latency": 667,
+        "input_tok": 1327,
+        "output_tok": 8,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 88,
+    "input": "Start by washing your hands. Next you'll want to",
+    "category": "instruction_giving",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "sanitize the entire kitchen",
+        "latency": 214,
+        "input_tok": 355,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "dry them thoroughly with a towel",
+        "latency": 552,
+        "input_tok": 314,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "make sure they're dry before applying lotion",
+        "latency": 410,
+        "input_tok": 1326,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 89,
+    "input": "Turn left at the light and then go straight until you see",
+    "category": "instruction_giving",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "the big red building",
+        "latency": 187,
+        "input_tok": 356,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "the gas station on your right",
+        "latency": 584,
+        "input_tok": 316,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "the big oak tree on the corner",
+        "latency": 674,
+        "input_tok": 1328,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 90,
+    "input": "Wait what?! I didn't know that was possible. How did they",
+    "category": "reaction",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "even manage to pull it off",
+        "latency": 176,
+        "input_tok": 358,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "manage to pull it off",
+        "latency": 474,
+        "input_tok": 317,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "manage to pull it off so smoothly",
+        "latency": 687,
+        "input_tok": 1329,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 91,
+    "input": "No way! That's insane. I can't believe they actually",
+    "category": "reaction",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "let someone do that",
+        "latency": 208,
+        "input_tok": 357,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "did it without any issues",
+        "latency": 595,
+        "input_tok": 315,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "did that without telling anyone",
+        "latency": 576,
+        "input_tok": 1327,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 92,
+    "input": "Oh my god are you serious?! That's so",
+    "category": "reaction",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "crazy I don't believe",
+        "latency": 176,
+        "input_tok": 354,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "crazy I can't believe",
+        "latency": 564,
+        "input_tok": 313,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "crazy, I can't believe it either",
+        "latency": 1066,
+        "input_tok": 1325,
+        "output_tok": 8,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 93,
+    "input": "Whoa I did not see that coming. What happened",
+    "category": "reaction",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "after the last argument",
+        "latency": 177,
+        "input_tok": 355,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "next? It was unexpected",
+        "latency": 414,
+        "input_tok": 314,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "I guess I wasn't expecting it either",
+        "latency": 752,
+        "input_tok": 1326,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 94,
+    "input": "Haha that's hilarious! I love how she",
+    "category": "reaction",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "can make anyone laugh",
+        "latency": 166,
+        "input_tok": 354,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "always finds a way to surprise",
+        "latency": 597,
+        "input_tok": 312,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "always finds a way to make everything funnier",
+        "latency": 709,
+        "input_tok": 1324,
+        "output_tok": 9,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 95,
+    "input": "I'm really sorry about yesterday. I didn't mean to",
+    "category": "apology",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "hurt your feelings so badly",
+        "latency": 174,
+        "input_tok": 356,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "hurt your feelings or upset you",
+        "latency": 536,
+        "input_tok": 314,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "cause any trouble or upset you.",
+        "latency": 1256,
+        "input_tok": 1326,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 96,
+    "input": "I owe you an apology. I shouldn't have",
+    "category": "apology",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "yelled at you like that",
+        "latency": 206,
+        "input_tok": 354,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "said those things yesterday",
+        "latency": 385,
+        "input_tok": 313,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "said what I did earlier, it was wrong",
+        "latency": 636,
+        "input_tok": 1325,
+        "output_tok": 9,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 97,
+    "input": "My bad, I totally forgot about our plans. I was",
+    "category": "apology",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "so caught up with work",
+        "latency": 176,
+        "input_tok": 356,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "caught up with work",
+        "latency": 384,
+        "input_tok": 316,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "caught up with work and lost track of",
+        "latency": 1257,
+        "input_tok": 1328,
+        "output_tok": 9,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 98,
+    "input": "I feel terrible about what happened. I wish I could",
+    "category": "apology",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "go back in time now",
+        "latency": 181,
+        "input_tok": 355,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "turn back time and fix",
+        "latency": 697,
+        "input_tok": 315,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "take back everything and fix it",
+        "latency": 593,
+        "input_tok": 1327,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 99,
+    "input": "Sorry for the late reply, I was caught up with",
+    "category": "apology",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "work and didn't have",
+        "latency": 204,
+        "input_tok": 355,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "work and other commitments",
+        "latency": 461,
+        "input_tok": 315,
+        "output_tok": 4,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "some urgent work that couldn't wait",
+        "latency": 978,
+        "input_tok": 1327,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 100,
+    "input": "Thank you so much for helping with the move. I really couldn't have",
+    "category": "gratitude",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "done it without your guys",
+        "latency": 187,
+        "input_tok": 359,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "done it without your support",
+        "latency": 501,
+        "input_tok": 318,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "done it without your support and patience",
+        "latency": 705,
+        "input_tok": 1330,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 101,
+    "input": "I really appreciate you taking the time to",
+    "category": "gratitude",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "help me with this project",
+        "latency": 176,
+        "input_tok": 352,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "help me with this project",
+        "latency": 443,
+        "input_tok": 312,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "help me out with this project",
+        "latency": 465,
+        "input_tok": 1324,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 102,
+    "input": "You've been so kind throughout this whole process. I just wanted to",
+    "category": "gratitude",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "express my gratitude sincerely",
+        "latency": 171,
+        "input_tok": 358,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "thank you for your support and patience",
+        "latency": 448,
+        "input_tok": 317,
+        "output_tok": 7,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "say thank you for all your support and",
+        "latency": 1020,
+        "input_tok": 1329,
+        "output_tok": 9,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 103,
+    "input": "Thanks for always being there for me. It means",
+    "category": "gratitude",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "a lot to me",
+        "latency": 160,
+        "input_tok": 354,
+        "output_tok": 5,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "a lot more than you know",
+        "latency": 630,
+        "input_tok": 314,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "a lot more than you know",
+        "latency": 678,
+        "input_tok": 1326,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  },
+  {
+    "idx": 104,
+    "input": "I'm so grateful for everything you've done. Without your help I",
+    "category": "gratitude",
+    "variants": {
+      "v_a_llama_b": {
+        "suggestion": "would be lost right now",
+        "latency": 207,
+        "input_tok": 358,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_b_nano_b": {
+        "suggestion": "wouldn't have made it through",
+        "latency": 561,
+        "input_tok": 316,
+        "output_tok": 6,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      },
+      "v_c_nano_custom": {
+        "suggestion": "don't know where I would be right now",
+        "latency": 654,
+        "input_tok": 1328,
+        "output_tok": 8,
+        "scores": {
+          "relevance": 0,
+          "tone_match": 0,
+          "naturalness": 0,
+          "length_appropriate": 0,
+          "answered": false,
+          "too_long": false,
+          "repeated": false
+        }
+      }
+    },
+    "winner": "tie"
+  }
+]

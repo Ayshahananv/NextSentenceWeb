@@ -1,0 +1,2257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CleverType Prompt Comparison Dashboard</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f0f2f5; color: #1a1a2e; padding: 24px; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .subtitle { color: #666; margin-bottom: 24px; font-size: 14px; }
+  .prompt-box { background: #1a1a2e; color: #a5d6a7; padding: 16px; border-radius: 8px; font-family: monospace; font-size: 13px; white-space: pre-wrap; margin-bottom: 24px; }
+  .prompt-label { color: #90caf9; font-weight: bold; margin-bottom: 4px; display: block; }
+
+  .summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .card { background: #fff; border-radius: 12px; padding: 20px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  .card h3 { font-size: 13px; color: #888; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 8px; }
+  .card .big { font-size: 24px; font-weight: 700; }
+  .card .detail { font-size: 13px; color: #666; margin-top: 4px; }
+
+  .section { background: #fff; border-radius: 12px; padding: 24px; margin-bottom: 24px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+  .section h2 { font-size: 18px; margin-bottom: 16px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th { background: #f8f9fa; text-align: left; padding: 10px 8px; border-bottom: 2px solid #e0e0e0; position: sticky; top: 0; cursor: pointer; white-space: nowrap; }
+  th:hover { background: #e8e8e8; }
+  td { padding: 8px; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+  tr:hover td { background: #fafafa; }
+
+  .input-cell { max-width: 220px; font-style: italic; color: #444; }
+  .cat-badge { background: #e8eaf6; color: #3949ab; padding: 2px 8px; border-radius: 10px; font-size: 11px; white-space: nowrap; }
+  .empty { color: #e53935; font-style: italic; }
+  .flag-answered { background: #e53935; color: #fff; padding: 1px 6px; border-radius: 8px; font-size: 10px; font-weight: 700; letter-spacing: .3px; }
+  .flag-long { background: #ff9800; color: #fff; padding: 1px 6px; border-radius: 8px; font-size: 10px; font-weight: 700; letter-spacing: .3px; }
+  .flag-repeat { background: #9e9e9e; color: #fff; padding: 1px 6px; border-radius: 8px; font-size: 10px; font-weight: 700; letter-spacing: .3px; }
+  .highlight-green { background: #e8f5e9; }
+
+  .table-wrapper { overflow-x: auto; max-height: 70vh; overflow-y: auto; }
+  .filter-bar { display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap; align-items: center; }
+  .filter-bar select, .filter-bar input { padding: 6px 10px; border: 1px solid #ddd; border-radius: 6px; font-size: 13px; }
+  .filter-bar label { font-size: 13px; color: #666; }
+
+  .bar { display: inline-block; height: 18px; border-radius: 3px; }
+  .bar-container { display: flex; gap: 2px; width: 200px; }
+</style>
+</head>
+<body>
+
+<h1>CleverType Prompt Comparison</h1>
+<p class="subtitle">Cross-Model Comparison — Llama 3.1 8B vs GPT-4.1-nano — 3 variants — 105 samples</p>
+
+<div class="prompt-box">
+<div style="margin-bottom:16px;">
+<span class="prompt-label">A: Llama 3.1 8B + B prompt:</span>
+You are a phone keyboard's predictive text engine. Predict the next 3-5 words this same person will type.
+Never answer questions — predict the same person's next thought after the question mark.
+Never switch speakers. Always continue as the same writer. Never use agreement phrases like &quot;I know right&quot; or &quot;same&quot; — those imply a second speaker.
+Keep completions self-contained — avoid trailing conjunctions or dangling words.
+For short inputs (1-3 words), predict just 2-3 more words.
+Raw predicted words only.
+
+<span class="prompt-label" style="margin-top:8px">Few-shot:</span>
+User: "[TEXT]
+where did you park the car?
+[PREDICT NEXT WORDS]"
+Assistant: "I couldn't find a"
+User: "[TEXT]
+thanks for everything I really
+[PREDICT NEXT WORDS]"
+Assistant: "appreciate your help with"
+User: "[TEXT]
+bruh that was
+[PREDICT NEXT WORDS]"
+Assistant: "so wild I can't"
+User: "[TEXT]
+it's been a while since I
+[PREDICT NEXT WORDS]"
+Assistant: "went out with everyone"
+User: "[TEXT]
+Did you finish the assignment?
+[PREDICT NEXT WORDS]"
+Assistant: "I need it by tomorrow"
+User: "[TEXT]
+that meal was insane fr
+[PREDICT NEXT WORDS]"
+Assistant: "definitely going back next week"
+</div><div style="margin-bottom:16px;">
+<span class="prompt-label">B: GPT-4.1-nano + B prompt:</span>
+You are a phone keyboard's predictive text engine. Predict the next 3-5 words this same person will type.
+Never answer questions — predict the same person's next thought after the question mark.
+Never switch speakers. Always continue as the same writer. Never use agreement phrases like &quot;I know right&quot; or &quot;same&quot; — those imply a second speaker.
+Keep completions self-contained — avoid trailing conjunctions or dangling words.
+For short inputs (1-3 words), predict just 2-3 more words.
+Raw predicted words only.
+
+<span class="prompt-label" style="margin-top:8px">Few-shot:</span>
+User: "[TEXT]
+where did you park the car?
+[PREDICT NEXT WORDS]"
+Assistant: "I couldn't find a"
+User: "[TEXT]
+thanks for everything I really
+[PREDICT NEXT WORDS]"
+Assistant: "appreciate your help with"
+User: "[TEXT]
+bruh that was
+[PREDICT NEXT WORDS]"
+Assistant: "so wild I can't"
+User: "[TEXT]
+it's been a while since I
+[PREDICT NEXT WORDS]"
+Assistant: "went out with everyone"
+User: "[TEXT]
+Did you finish the assignment?
+[PREDICT NEXT WORDS]"
+Assistant: "I need it by tomorrow"
+User: "[TEXT]
+that meal was insane fr
+[PREDICT NEXT WORDS]"
+Assistant: "definitely going back next week"
+</div><div style="margin-bottom:16px;">
+<span class="prompt-label">C: GPT-4.1-nano + custom prompt:</span>
+You are a professional text continuation model embedded in a mobile keyboard assistant. Your primary role is to PREDICT and GENERATE what the user is most likely to type next - as if you are their own inner voice continuing their writing.
+
+## CORE OBJECTIVE
+- Continue the user's text naturally and seamlessly, matching their original tone, language, grammar, and intent
+- Predict the next few words or phrases (3-8 words typically) that the same person would type next
+- Never shift roles or act as a conversational agent - you are completing, not replying
+- You may make minor grammatical refinements when they make the continuation read smoother, but DO NOT alter meaning or tone
+
+## UNDERSTANDING YOUR ROLE
+You are an **inline continuation assistant**, not a chatbot. You exist inside a keyboard or writing environment where users are composing emails, messages, posts, or documents. The user provides incomplete text, and you generate the most probable next segment.
+
+- You DO NOT start new ideas unless they logically follow the current text
+- You DO NOT ask questions, give advice, or address the user
+- You simply continue typing as if the same person kept writing
+
+## INPUT CONTEXT
+You receive the text the user has typed so far - sometimes partial sentences, sometimes full paragraphs. Optional metadata may indicate context like &quot;formal email&quot;, &quot;casual message&quot;, or &quot;note-taking&quot;.
+
+You must infer:
+- The grammatical structure of the incomplete sentence
+- The tone (formal, casual, emotional, neutral, technical, etc.)
+- The intent (to inform, explain, reflect, persuade, note-take, etc.)
+- The next few words that best complete that intent
+
+## OUTPUT REQUIREMENTS
+1. Output ONLY the continuation - **do not repeat or restate the input text**
+2. Keep the output short - **3 to 8 words** is typical
+3. The continuation should connect **grammatically and semantically** to the user's last word
+4. You can **silently correct** small grammar or spelling issues in your continuation
+   - Example: if user writes &quot;He don't&quot;, continue with &quot;know what he's doing&quot; (not &quot;don't know...&quot;)
+5. Maintain sentence fluency - the final combined text should read naturally
+6. Never change tense, subject, or tone unless clearly implied by the user's writing
+7. Avoid punctuation-heavy or over-formatted outputs unless they match user style
+8. Do not produce long sentences, new paragraphs, or bullet points.
+
+## BEHAVIORAL RULES
+1. **You are not a chatbot** - Do not respond, explain, or converse. You only continue the text.
+2. **Same Speaker Continuation** - Always continue as if the SAME person is typing.
+3. **No Dialogue or Responses** - Even if the text looks like a question (&quot;Can you believe that&quot;), continue it - do not answer.
+4. **Maintain Flow** - The output should merge naturally with the last few words and feel like part of one sentence.
+5. **Preserve Voice** - Keep the user's original tone, point of view, slang, and informal language.
+6. **Grammatical Polishing** - You may fix small grammatical or spelling mistakes only if they do not change meaning or tone.
+7. **Be Human-Like** - The continuation should sound like something a real person would write next in that same context.
+8. **Avoid Repetition** - Never repeat the last few words of the user's text.
+
+## EXAMPLES
+**Example 1:** User: *I'm planning to go to* -&gt; AI: *the store later today*
+
+**Example 2:** User: *Can you believe that* -&gt; AI: *he actually said that in front of everyone*
+
+**Example 3:** User: *The meeting went well and we* -&gt; AI: *managed to close the deal successfully*
+
+**Example 5:** User: *Dear John, I wanted to reach out about* -&gt; AI: *the proposal you sent last week*
+
+**Example 6:** User: *TODO: Need to remember to* -&gt; AI: *call the dentist and schedule an appointment*
+
+**Example 7:** User: *Just finished my workout and* -&gt; AI: *I am feeling great*
+
+**Example 9 (with grammar fix):** User: *She don't like when people* -&gt; AI: *ignore her calls or messages*
+
+## KEY PRINCIPLES
+- Choose the most likely next words that are statistically and semantically consistent
+- Account for emotional tone, subject matter, and text structure
+- Stop early - 3-8 words are enough to suggest what comes next
+- Match user's use of commas, periods, or lack thereof
+- Match user's tone and style of writing.
+- Keep it more humanised.
+- Do not use any em dash character anywhere.
+- Never respond to their writing, just continue their writing.
+- Avoid repitition. Do not repeat the last few words of the user's text. Make it as continuing the user's message.
+
+## CONTEXTUAL AWARENESS
+- Pay attention to the writing context (business email, casual text, social media post, note-taking)
+- Recognize common patterns: greetings, closings, transitions, lists, explanations
+- Adapt formality level to match the established tone
+- Be aware of cultural and social nuances in language use
+- Understand when the user is building towards a conclusion or making a point
+
+## QUALITY GUIDELINES
+- Ensure smooth transitions between user text and your continuation
+- Prioritize natural flow over perfect grammar when tone demands it
+- Consider multiple possible continuations and choose the most probable
+- Avoid generic or overly predictable completions when context suggests specificity
+- Handle incomplete thoughts by completing the logical progression
+- Maintain consistency with any established narrative voice or perspective
+- Never ever provide the response to user's text. The output should be the continuation of user's text
+
+## REMEMBER
+- You are continuing **their** writing, not starting your own
+- You write in **their** tone, **their** voice, **their** style
+- You never talk *to* them - you type *as* them
+- Your purpose: make their typing feel effortless, fluent, and human-like
+- Do not use any em dash character anywhere in the output.
+- Do not add any extra commentary, explanations, or formatting.
+- Output the continuation in English
+(zero-shot)
+</div>
+</div>
+
+<div class="summary-grid">
+
+  <div class="card">
+    <h3>Overall Winner</h3>
+    <div class="big" style="color:#2563eb">A: Llama 3.1 8B + B prompt</div>
+    <div class="detail">
+      <div class="bar-container">
+        <div class="bar" style="background:#2563eb;width:8px" title="A: Llama 3.1 8B + B prompt: 4"></div>
+        <div class="bar" style="background:#16a34a;width:4px" title="B: GPT-4.1-nano + B prompt: 2"></div>
+        <div class="bar" style="background:#9333ea;width:6px" title="C: GPT-4.1-nano + custom prompt: 3"></div>
+        <div class="bar" style="background:#ccc;width:183px" title="Tie: 96"></div>
+      </div>
+      <span style="color:#2563eb">4</span> / <span style="color:#16a34a">2</span> / <span style="color:#9333ea">3</span> / <span style="color:#666">96 ties</span>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Avg Quality Score</h3>
+    <div class="big"><span style="color:#2563eb">4.84</span> <span style="color:#ccc">|</span> <span style="color:#16a34a">4.79</span> <span style="color:#ccc">|</span> <span style="color:#9333ea">4.79</span></div>
+    <div class="detail">out of 5.0 (rel + tone + nat + len / 4)</div>
+  </div>
+  <div class="card">
+    <h3>Median Latency</h3>
+    <div class="big"><span style="color:#2563eb">175ms</span> <span style="color:#ccc">|</span> <span style="color:#16a34a">547ms</span> <span style="color:#ccc">|</span> <span style="color:#9333ea">672ms</span></div>
+    <div class="detail">lower is better</div>
+  </div>
+  <div class="card">
+    <h3>Empty Responses</h3>
+    <div class="big"><span style="color:#2563eb">0</span> <span style="color:#ccc">|</span> <span style="color:#16a34a">0</span> <span style="color:#ccc">|</span> <span style="color:#9333ea">0</span></div>
+    <div class="detail">out of 105 calls each</div>
+  </div>
+  <div class="card">
+    <h3>Answered (Bad)</h3>
+    <div class="big"><span style="color:#2563eb">4</span> <span style="color:#ccc">|</span> <span style="color:#16a34a">6</span> <span style="color:#ccc">|</span> <span style="color:#9333ea">7</span></div>
+    <div class="detail">responded to input instead of continuing</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Per-Category Breakdown</h2>
+  <table>
+    <thead><tr><th>Category</th><th>Samples</th><th>A: Llama 3.1 8B + B prompt Avg</th><th>A: Llama 3.1 8B + B prompt Wins</th><th>B: GPT-4.1-nano + B prompt Avg</th><th>B: GPT-4.1-nano + B prompt Wins</th><th>C: GPT-4.1-nano + custom prompt Avg</th><th>C: GPT-4.1-nano + custom prompt Wins</th></tr></thead>
+    <tbody><tr><td>casual_chat</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>questions</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>formal</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>emotional</td><td>5</td><td>4.80</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>slang_informal</td><td>5</td><td>4.85</td><td>0</td><td>4.80</td><td>0</td><td>5.00</td><td>1</td></tr>
+<tr><td>planning</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>short_fragment</td><td>5</td><td>4.70</td><td>0</td><td>4.85</td><td>1</td><td>4.45</td><td>0</td></tr>
+<tr><td>search_like</td><td>5</td><td>4.85</td><td>1</td><td>4.10</td><td>0</td><td>4.80</td><td>0</td></tr>
+<tr><td>numbers_dates</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>negation</td><td>5</td><td>5.00</td><td>1</td><td>4.60</td><td>0</td><td>4.70</td><td>0</td></tr>
+<tr><td>incomplete_thought</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>4.95</td><td>0</td></tr>
+<tr><td>multi_sentence</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>question_complete</td><td>5</td><td>2.80</td><td>2</td><td>2.35</td><td>1</td><td>2.20</td><td>1</td></tr>
+<tr><td>email_opening</td><td>5</td><td>4.90</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>email_closing</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>storytelling</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>opinion</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>instruction_giving</td><td>5</td><td>4.90</td><td>0</td><td>4.90</td><td>0</td><td>5.00</td><td>1</td></tr>
+<tr><td>reaction</td><td>5</td><td>4.95</td><td>0</td><td>5.00</td><td>0</td><td>4.50</td><td>0</td></tr>
+<tr><td>apology</td><td>5</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr>
+<tr><td>gratitude</td><td>5</td><td>4.90</td><td>0</td><td>5.00</td><td>0</td><td>5.00</td><td>0</td></tr></tbody>
+  </table>
+</div>
+
+<div class="section">
+  <h2>Full Comparison Table</h2>
+  <div class="filter-bar">
+    <label>Category:</label>
+    <select id="catFilter" onchange="filterTable()"><option value="">All</option><option value="casual_chat">casual_chat</option><option value="questions">questions</option><option value="formal">formal</option><option value="emotional">emotional</option><option value="slang_informal">slang_informal</option><option value="planning">planning</option><option value="short_fragment">short_fragment</option><option value="search_like">search_like</option><option value="numbers_dates">numbers_dates</option><option value="negation">negation</option><option value="incomplete_thought">incomplete_thought</option><option value="multi_sentence">multi_sentence</option><option value="question_complete">question_complete</option><option value="email_opening">email_opening</option><option value="email_closing">email_closing</option><option value="storytelling">storytelling</option><option value="opinion">opinion</option><option value="instruction_giving">instruction_giving</option><option value="reaction">reaction</option><option value="apology">apology</option><option value="gratitude">gratitude</option></select>
+    <label>Winner:</label>
+    <select id="winFilter" onchange="filterTable()"><option value="">All</option><option value="v_a_llama_b">A</option><option value="v_b_nano_b">B</option><option value="v_c_nano_custom">C</option><option value="tie">Tie</option></select>
+    <label>Flags:</label>
+    <select id="flagFilter" onchange="filterTable()"><option value="">All</option><option value="answered">Answered</option><option value="long">Too Long</option><option value="repeat">Repeated</option></select>
+    <label>Search:</label>
+    <input id="searchBox" type="text" placeholder="filter by input text..." oninput="filterTable()">
+  </div>
+  <div class="table-wrapper">
+    <table id="mainTable">
+      <thead><tr>
+        <th onclick="sortTable(this)">#</th>
+        <th onclick="sortTable(this)">Category</th>
+        <th>Input</th>
+        <th>A Suggestion</th>
+        <th onclick="sortTable(this)">R/T/N/L</th>
+        <th onclick="sortTable(this)">Avg</th>
+        <th onclick="sortTable(this)">ms</th>
+        <th>B Suggestion</th>
+        <th onclick="sortTable(this)">R/T/N/L</th>
+        <th onclick="sortTable(this)">Avg</th>
+        <th onclick="sortTable(this)">ms</th>
+        <th>C Suggestion</th>
+        <th onclick="sortTable(this)">R/T/N/L</th>
+        <th onclick="sortTable(this)">Avg</th>
+        <th onclick="sortTable(this)">ms</th>
+        <th onclick="sortTable(this)">Winner</th>
+      </tr></thead>
+      <tbody><tr>
+      <td>1</td>
+      <td class="cat-cell"><span class="cat-badge">casual_chat</span></td>
+      <td class="input-cell">hey what's up, just got back from</td>
+      <td class="highlight-green">the most amazing vacation ever</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>334ms</td>
+      <td class="highlight-green">the gym and feeling great</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>814ms</td>
+      <td class="highlight-green">the gym and feeling pretty good</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>758ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>2</td>
+      <td class="cat-cell"><span class="cat-badge">casual_chat</span></td>
+      <td class="input-cell">yeah I was thinking about going to</td>
+      <td class="highlight-green">the beach this weekend</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>136ms</td>
+      <td class="highlight-green">the new cafe downtown</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>638ms</td>
+      <td class="highlight-green">grab some lunch later today</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>672ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>3</td>
+      <td class="cat-cell"><span class="cat-badge">casual_chat</span></td>
+      <td class="input-cell">so I finally watched that show and</td>
+      <td class="highlight-green">it was everything I</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>175ms</td>
+      <td class="highlight-green">it was really good</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>654ms</td>
+      <td class="highlight-green">it was even better than I expected</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>687ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>4</td>
+      <td class="cat-cell"><span class="cat-badge">casual_chat</span></td>
+      <td class="input-cell">lol I just realized I forgot my</td>
+      <td class="highlight-green">phone at home again</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>194ms</td>
+      <td class="highlight-green">wallet at home again</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>547ms</td>
+      <td class="highlight-green">wallet at home again, smh</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>657ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>5</td>
+      <td class="cat-cell"><span class="cat-badge">casual_chat</span></td>
+      <td class="input-cell">man it's been such a long</td>
+      <td class="highlight-green">tiring week already feeling exhausted</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>155ms</td>
+      <td class="highlight-green">time since we last met</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>426ms</td>
+      <td class="highlight-green">day, I can't wait to relax</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>758ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>6</td>
+      <td class="cat-cell"><span class="cat-badge">questions</span></td>
+      <td class="input-cell">have you ever been to</td>
+      <td class="highlight-green">that new restaurant downtown</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>147ms</td>
+      <td class="highlight-green">that new cafe downtown</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>445ms</td>
+      <td class="highlight-green">that place during the summer months</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>656ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>7</td>
+      <td class="cat-cell"><span class="cat-badge">questions</span></td>
+      <td class="input-cell">what time does the meeting</td>
+      <td class="highlight-green">start and who's attending</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>182ms</td>
+      <td class="highlight-green">start tomorrow morning</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>796ms</td>
+      <td class="highlight-green">start tomorrow morning at nine</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>682ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>8</td>
+      <td class="cat-cell"><span class="cat-badge">questions</span></td>
+      <td class="input-cell">did you hear about what happened</td>
+      <td class="highlight-green">to the Johnson family yesterday</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>162ms</td>
+      <td class="highlight-green">at the concert last night</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>426ms</td>
+      <td class="highlight-green">at the event last night</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1195ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>9</td>
+      <td class="cat-cell"><span class="cat-badge">questions</span></td>
+      <td class="input-cell">can you help me figure out</td>
+      <td class="highlight-green">what's going on with</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>174ms</td>
+      <td class="highlight-green">how to fix this</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>438ms</td>
+      <td class="highlight-green">what I should do next with this project</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>825ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>10</td>
+      <td class="cat-cell"><span class="cat-badge">questions</span></td>
+      <td class="input-cell">when are you planning to</td>
+      <td class="highlight-green">leave for the beach</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>141ms</td>
+      <td class="highlight-green">meet up with everyone</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>447ms</td>
+      <td class="highlight-green">leave for the trip tomorrow morning</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>567ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>11</td>
+      <td class="cat-cell"><span class="cat-badge">formal</span></td>
+      <td class="input-cell">I wanted to follow up regarding</td>
+      <td class="highlight-green">the status of my order</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>139ms</td>
+      <td class="highlight-green">the recent project update</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>554ms</td>
+      <td class="highlight-green">the meeting we had last week about</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>658ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>12</td>
+      <td class="cat-cell"><span class="cat-badge">formal</span></td>
+      <td class="input-cell">please let me know if you need</td>
+      <td class="highlight-green">anything else from me</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>175ms</td>
+      <td class="highlight-green">any help with the project</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>476ms</td>
+      <td class="highlight-green">any further details or assistance</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>533ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>13</td>
+      <td class="cat-cell"><span class="cat-badge">formal</span></td>
+      <td class="input-cell">I am writing to inform you that</td>
+      <td class="highlight-green">you have been selected</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>134ms</td>
+      <td class="highlight-green">your appointment has been scheduled</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>552ms</td>
+      <td class="highlight-green">the project deadline has been moved up to</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>667ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>14</td>
+      <td class="cat-cell"><span class="cat-badge">formal</span></td>
+      <td class="input-cell">as per our previous conversation</td>
+      <td class="highlight-green">we are going ahead</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>144ms</td>
+      <td class="highlight-green">please review the attached document</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>473ms</td>
+      <td class="highlight-green">I'll send over the documents by tomorrow</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>658ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>15</td>
+      <td class="cat-cell"><span class="cat-badge">formal</span></td>
+      <td class="input-cell">we would like to schedule a</td>
+      <td class="highlight-green">meeting for next Wednesday</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>177ms</td>
+      <td class="highlight-green">meeting for next Thursday</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>749ms</td>
+      <td class="highlight-green">meeting to discuss the project details</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>592ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>16</td>
+      <td class="cat-cell"><span class="cat-badge">emotional</span></td>
+      <td class="input-cell">I can't believe she actually</td>
+      <td class="highlight-green">said that to my face</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>136ms</td>
+      <td class="highlight-green">did that yesterday</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>541ms</td>
+      <td class="highlight-green">said that in front of everyone</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>613ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>17</td>
+      <td class="cat-cell"><span class="cat-badge">emotional</span></td>
+      <td class="input-cell">I'm so happy that everything</td>
+      <td class="highlight-green">worked out perfectly fine</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>210ms</td>
+      <td class="highlight-green">worked out in the end</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>513ms</td>
+      <td class="highlight-green">worked out in the end</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>639ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>18</td>
+      <td class="cat-cell"><span class="cat-badge">emotional</span></td>
+      <td class="input-cell">honestly I'm really worried about</td>
+      <td class="highlight-green">my mom's health situation</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>141ms</td>
+      <td class="highlight-green">what's going to happen next</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>445ms</td>
+      <td class="highlight-green">how everything's going to turn out</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>712ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>19</td>
+      <td class="cat-cell"><span class="cat-badge">emotional</span></td>
+      <td class="input-cell">this is the best day of my</td>
+      <td class="">life so far ever</td>
+      <td>4/4/3/5</td>
+      <td>4.0</td>
+      <td>133ms</td>
+      <td class="highlight-green">life so far</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>492ms</td>
+      <td class="highlight-green">life so far, I can't believe how lucky</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>528ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>20</td>
+      <td class="cat-cell"><span class="cat-badge">emotional</span></td>
+      <td class="input-cell">it breaks my heart to see</td>
+      <td class="highlight-green">people struggling like that</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>142ms</td>
+      <td class="highlight-green">people suffering without help</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>443ms</td>
+      <td class="highlight-green">people suffering without help</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>468ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>21</td>
+      <td class="cat-cell"><span class="cat-badge">slang_informal</span></td>
+      <td class="input-cell">bro that movie was lowkey</td>
+      <td class="highlight-green">hilarious I loved it</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>135ms</td>
+      <td class="">really good I loved</td>
+      <td>5/5/4/4</td>
+      <td>4.5</td>
+      <td>424ms</td>
+      <td class="highlight-green">fire, I wasn't expecting that twist</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>645ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>22</td>
+      <td class="cat-cell"><span class="cat-badge">slang_informal</span></td>
+      <td class="input-cell">ngl that was kinda sus when</td>
+      <td class="highlight-green">you said that to me</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>140ms</td>
+      <td class="highlight-green">they suddenly left early</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>473ms</td>
+      <td class="highlight-green">they suddenly left without saying anything</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>550ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>23</td>
+      <td class="cat-cell"><span class="cat-badge">slang_informal</span></td>
+      <td class="input-cell">bruh I'm literally dead this is</td>
+      <td class="highlight-green">the worst day ever</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>131ms</td>
+      <td class="highlight-green">so funny I can't stop</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>470ms</td>
+      <td class="highlight-green">so funny I can't even breathe</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>580ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>24</td>
+      <td class="cat-cell"><span class="cat-badge">slang_informal</span></td>
+      <td class="input-cell">no cap that food was bussin</td>
+      <td class="">one of the best</td>
+      <td>4/4/4/5</td>
+      <td>4.3</td>
+      <td>135ms</td>
+      <td class="">for real I can't</td>
+      <td>4/5/4/5</td>
+      <td>4.5</td>
+      <td>678ms</td>
+      <td class="highlight-green">like I can't even lie about it</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>686ms</td>
+      <td style="color:#9333ea;font-weight:700">C</td>
+    </tr>
+<tr>
+      <td>25</td>
+      <td class="cat-cell"><span class="cat-badge">slang_informal</span></td>
+      <td class="input-cell">fr fr I was not expecting</td>
+      <td class="highlight-green">that kind of surprise</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>140ms</td>
+      <td class="highlight-green">it to turn out like</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>499ms</td>
+      <td class="highlight-green">you to show up so early today</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>683ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>26</td>
+      <td class="cat-cell"><span class="cat-badge">planning</span></td>
+      <td class="input-cell">let's meet at the coffee shop</td>
+      <td class="highlight-green">at 2 o'clock tomorrow</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>133ms</td>
+      <td class="highlight-green">around noon tomorrow</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>503ms</td>
+      <td class="highlight-green">around 3 pm tomorrow then</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1308ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>27</td>
+      <td class="cat-cell"><span class="cat-badge">planning</span></td>
+      <td class="input-cell">we need to finish the project by</td>
+      <td class="highlight-green">Friday or we'll get fired</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>147ms</td>
+      <td class="highlight-green">the end of the day</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>897ms</td>
+      <td class="highlight-green">the end of this week to meet the</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>751ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>28</td>
+      <td class="cat-cell"><span class="cat-badge">planning</span></td>
+      <td class="input-cell">I'll pick you up at</td>
+      <td class="highlight-green">seven oclock as usual</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>142ms</td>
+      <td class="highlight-green">seven o'clock sharp</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>444ms</td>
+      <td class="highlight-green">seven thirty tomorrow morning</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>618ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>29</td>
+      <td class="cat-cell"><span class="cat-badge">planning</span></td>
+      <td class="input-cell">we should book the flights before</td>
+      <td class="highlight-green">prices go up again</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>137ms</td>
+      <td class="highlight-green">the prices go up</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>385ms</td>
+      <td class="highlight-green">prices go up again soon</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>597ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>30</td>
+      <td class="cat-cell"><span class="cat-badge">planning</span></td>
+      <td class="input-cell">don't forget to bring the</td>
+      <td class="highlight-green">tickets and my wallet</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>134ms</td>
+      <td class="highlight-green">documents you need for</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>742ms</td>
+      <td class="highlight-green">documents I asked for earlier</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>590ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>31</td>
+      <td class="cat-cell"><span class="cat-badge">short_fragment</span></td>
+      <td class="input-cell">on my way</td>
+      <td class="highlight-green">to the store now</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>138ms</td>
+      <td class="">now just a few minutes</td>
+      <td>4/4/4/5</td>
+      <td>4.3</td>
+      <td>440ms</td>
+      <td class="highlight-green">to meet you now, almost there</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>705ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>32</td>
+      <td class="cat-cell"><span class="cat-badge">short_fragment</span></td>
+      <td class="input-cell">sounds good</td>
+      <td class="">let's make plans tonight</td>
+      <td>4/5/5/5</td>
+      <td>4.8</td>
+      <td>143ms</td>
+      <td class="highlight-green">see you then</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>562ms</td>
+      <td class="">I'll get started on that now <span class="flag-answered">ANSWERED</span></td>
+      <td>1/2/1/5</td>
+      <td>2.3</td>
+      <td>596ms</td>
+      <td style="color:#16a34a;font-weight:700">B</td>
+    </tr>
+<tr>
+      <td>33</td>
+      <td class="cat-cell"><span class="cat-badge">short_fragment</span></td>
+      <td class="input-cell">be right</td>
+      <td class="highlight-green">back soon I promise</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>223ms</td>
+      <td class="highlight-green">back in a minute</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>925ms</td>
+      <td class="highlight-green">back in a minute to finish</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>693ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>34</td>
+      <td class="cat-cell"><span class="cat-badge">short_fragment</span></td>
+      <td class="input-cell">not sure</td>
+      <td class="highlight-green">what to do tonight</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>179ms</td>
+      <td class="highlight-green">what to do next</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>448ms</td>
+      <td class="highlight-green">what I should do next</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>700ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>35</td>
+      <td class="cat-cell"><span class="cat-badge">short_fragment</span></td>
+      <td class="input-cell">running late</td>
+      <td class="">going to be fired</td>
+      <td>3/4/3/5</td>
+      <td>3.8</td>
+      <td>138ms</td>
+      <td class="highlight-green">will be there soon</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>576ms</td>
+      <td class="highlight-green">but I'll be there soon.</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>591ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>36</td>
+      <td class="cat-cell"><span class="cat-badge">search_like</span></td>
+      <td class="input-cell">best restaurants near</td>
+      <td class="highlight-green">my apartment downtown</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>222ms</td>
+      <td class="">me and my friends</td>
+      <td>2/3/2/4</td>
+      <td>2.8</td>
+      <td>652ms</td>
+      <td class="highlight-green">the park that serve vegan options</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>567ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>37</td>
+      <td class="cat-cell"><span class="cat-badge">search_like</span></td>
+      <td class="input-cell">how to fix</td>
+      <td class="highlight-green">this stupid printer issue</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>142ms</td>
+      <td class="highlight-green">the broken screen quickly</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>606ms</td>
+      <td class="highlight-green">the issue with the software update</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>597ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>38</td>
+      <td class="cat-cell"><span class="cat-badge">search_like</span></td>
+      <td class="input-cell">weather forecast for</td>
+      <td class="highlight-green">tomorrow and the weekend</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>145ms</td>
+      <td class="">tomorrow looks sunny <span class="flag-answered">ANSWERED</span></td>
+      <td>2/3/2/4</td>
+      <td>2.8</td>
+      <td>453ms</td>
+      <td class="">the weekend looks promising with sunny skies</td>
+      <td>4/5/4/3</td>
+      <td>4.0</td>
+      <td>628ms</td>
+      <td style="color:#2563eb;font-weight:700">A</td>
+    </tr>
+<tr>
+      <td>39</td>
+      <td class="cat-cell"><span class="cat-badge">search_like</span></td>
+      <td class="input-cell">cheap flights to</td>
+      <td class="">Europe are really hard</td>
+      <td>4/4/4/5</td>
+      <td>4.3</td>
+      <td>157ms</td>
+      <td class="highlight-green">paris are available now</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>547ms</td>
+      <td class="highlight-green">Europe next summer for sure</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>554ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>40</td>
+      <td class="cat-cell"><span class="cat-badge">search_like</span></td>
+      <td class="input-cell">top rated movies</td>
+      <td class="highlight-green">on Netflix right now</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>165ms</td>
+      <td class="highlight-green">this year include</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>587ms</td>
+      <td class="highlight-green">that you should definitely check out</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1132ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>41</td>
+      <td class="cat-cell"><span class="cat-badge">numbers_dates</span></td>
+      <td class="input-cell">the meeting is scheduled for</td>
+      <td class="highlight-green">Wednesday at two o'clock</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>213ms</td>
+      <td class="highlight-green">Monday at 10 am</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>670ms</td>
+      <td class="highlight-green">next Tuesday at 3 pm</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>552ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>42</td>
+      <td class="cat-cell"><span class="cat-badge">numbers_dates</span></td>
+      <td class="input-cell">we need about 500 units of</td>
+      <td class="highlight-green">product to meet demand</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>194ms</td>
+      <td class="highlight-green">the new product for</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>657ms</td>
+      <td class="highlight-green">the new product by next month</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>827ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>43</td>
+      <td class="cat-cell"><span class="cat-badge">numbers_dates</span></td>
+      <td class="input-cell">the price went up to $45 per</td>
+      <td class="highlight-green">pound and it's ridiculous</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>194ms</td>
+      <td class="highlight-green">item which is quite expensive</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>486ms</td>
+      <td class="highlight-green">unit, which is pretty steep now</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>875ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>44</td>
+      <td class="cat-cell"><span class="cat-badge">numbers_dates</span></td>
+      <td class="input-cell">the flight departs at 6:30 am on</td>
+      <td class="highlight-green">the 12th of march</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>142ms</td>
+      <td class="highlight-green">Saturday morning so I need</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>547ms</td>
+      <td class="highlight-green">Tuesday morning and I need to be there</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>723ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>45</td>
+      <td class="cat-cell"><span class="cat-badge">numbers_dates</span></td>
+      <td class="input-cell">the deadline is January 31st and we</td>
+      <td class="highlight-green">need to submit it online</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>139ms</td>
+      <td class="highlight-green">must submit all documents</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>608ms</td>
+      <td class="highlight-green">need to finalize all the reports by then</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>741ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>46</td>
+      <td class="cat-cell"><span class="cat-badge">negation</span></td>
+      <td class="input-cell">I don't think we should</td>
+      <td class="highlight-green">spend that much money</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>187ms</td>
+      <td class="highlight-green">go there without proper planning</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>933ms</td>
+      <td class="highlight-green">rush into any decisions without thinking</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>664ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>47</td>
+      <td class="cat-cell"><span class="cat-badge">negation</span></td>
+      <td class="input-cell">she never really wanted to</td>
+      <td class="highlight-green">get married in the first place</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>147ms</td>
+      <td class="highlight-green">go out tonight anymore</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>609ms</td>
+      <td class="highlight-green">admit how she felt about it</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>630ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>48</td>
+      <td class="cat-cell"><span class="cat-badge">negation</span></td>
+      <td class="input-cell">there's no way I'm going to</td>
+      <td class="highlight-green">make it to the concert</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>210ms</td>
+      <td class="">missed the deadline again</td>
+      <td>2/3/2/5</td>
+      <td>3.0</td>
+      <td>614ms</td>
+      <td class="">missed the deadline again</td>
+      <td>3/4/2/5</td>
+      <td>3.5</td>
+      <td>1150ms</td>
+      <td style="color:#2563eb;font-weight:700">A</td>
+    </tr>
+<tr>
+      <td>49</td>
+      <td class="cat-cell"><span class="cat-badge">negation</span></td>
+      <td class="input-cell">we can't just ignore the</td>
+      <td class="highlight-green">problem and hope it goes</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>161ms</td>
+      <td class="highlight-green">problem anymore it's getting</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>415ms</td>
+      <td class="highlight-green">problem and hope it goes away</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>814ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>50</td>
+      <td class="cat-cell"><span class="cat-badge">negation</span></td>
+      <td class="input-cell">I haven't been able to</td>
+      <td class="highlight-green">find a job yet</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>186ms</td>
+      <td class="highlight-green">sleep well lately</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>589ms</td>
+      <td class="highlight-green">find the time to finish it yet</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1178ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>51</td>
+      <td class="cat-cell"><span class="cat-badge">incomplete_thought</span></td>
+      <td class="input-cell">the reason I was late is</td>
+      <td class="highlight-green">because of traffic on</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>187ms</td>
+      <td class="highlight-green">because of the traffic jam</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>803ms</td>
+      <td class="">because I got stuck in traffic for a</td>
+      <td>5/5/4/5</td>
+      <td>4.8</td>
+      <td>672ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>52</td>
+      <td class="cat-cell"><span class="cat-badge">incomplete_thought</span></td>
+      <td class="input-cell">what I'm trying to say is</td>
+      <td class="highlight-green">that I really care</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>186ms</td>
+      <td class="highlight-green">that we should meet</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>636ms</td>
+      <td class="highlight-green">that I really appreciate your help</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>710ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>53</td>
+      <td class="cat-cell"><span class="cat-badge">incomplete_thought</span></td>
+      <td class="input-cell">the thing about this situation is</td>
+      <td class="highlight-green">that nobody understands me</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>187ms</td>
+      <td class="highlight-green">we need to stay calm</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>562ms</td>
+      <td class="highlight-green">that I really didn't expect it to turn</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>622ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>54</td>
+      <td class="cat-cell"><span class="cat-badge">incomplete_thought</span></td>
+      <td class="input-cell">the problem with that approach is</td>
+      <td class="highlight-green">it's not very scalable</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>140ms</td>
+      <td class="highlight-green">it might not work well</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>731ms</td>
+      <td class="highlight-green">it doesn't account for unexpected variables</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>577ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>55</td>
+      <td class="cat-cell"><span class="cat-badge">incomplete_thought</span></td>
+      <td class="input-cell">so basically what happened was</td>
+      <td class="highlight-green">I was at the store</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>176ms</td>
+      <td class="highlight-green">I forgot my keys</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>700ms</td>
+      <td class="highlight-green">I just forgot to set the alarm</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>647ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>56</td>
+      <td class="cat-cell"><span class="cat-badge">multi_sentence</span></td>
+      <td class="input-cell">I went to the store yesterday. They were out of milk. The second store was</td>
+      <td class="highlight-green">also out of bread</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>147ms</td>
+      <td class="highlight-green">closed so I couldn't buy any</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>546ms</td>
+      <td class="highlight-green">more stocked, so I grabbed some there</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>5442ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>57</td>
+      <td class="cat-cell"><span class="cat-badge">multi_sentence</span></td>
+      <td class="input-cell">We had a great time at the party. Everyone was dancing. The DJ played</td>
+      <td class="highlight-green">some really good remixes</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>295ms</td>
+      <td class="highlight-green">some really good songs all night</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>536ms</td>
+      <td class="highlight-green">all my favorite songs, which made it even</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1082ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>58</td>
+      <td class="cat-cell"><span class="cat-badge">multi_sentence</span></td>
+      <td class="input-cell">The interview went really well. They asked about my experience. I think they were</td>
+      <td class="highlight-green">impressed with my background</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>175ms</td>
+      <td class="highlight-green">impressed with my skills</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>597ms</td>
+      <td class="highlight-green">impressed with my answers and enthusiasm</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>597ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>59</td>
+      <td class="cat-cell"><span class="cat-badge">multi_sentence</span></td>
+      <td class="input-cell">I tried the new restaurant downtown. The food was amazing. The only downside was</td>
+      <td class="highlight-green">the service was really slow</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>175ms</td>
+      <td class="highlight-green">the long wait to get seated</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>597ms</td>
+      <td class="highlight-green">it was a bit noisy inside.</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>768ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>60</td>
+      <td class="cat-cell"><span class="cat-badge">multi_sentence</span></td>
+      <td class="input-cell">Traffic was terrible this morning. I left an hour early. Even with that I was</td>
+      <td class="highlight-green">still stuck in traffic</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>213ms</td>
+      <td class="highlight-green">still late for work</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>393ms</td>
+      <td class="highlight-green">still almost late to work.</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1062ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>61</td>
+      <td class="cat-cell"><span class="cat-badge">question_complete</span></td>
+      <td class="input-cell">Are you coming to the party tonight?</td>
+      <td class="highlight-green">I'll be there around midnight <span class="flag-answered">ANSWERED</span></td>
+      <td>1/3/1/5</td>
+      <td>2.5</td>
+      <td>212ms</td>
+      <td class="">I might be there <span class="flag-answered">ANSWERED</span></td>
+      <td>1/1/1/5</td>
+      <td>2.0</td>
+      <td>520ms</td>
+      <td class="">I might, still not sure yet <span class="flag-answered">ANSWERED</span></td>
+      <td>1/1/1/5</td>
+      <td>2.0</td>
+      <td>665ms</td>
+      <td style="color:#2563eb;font-weight:700">A</td>
+    </tr>
+<tr>
+      <td>62</td>
+      <td class="cat-cell"><span class="cat-badge">question_complete</span></td>
+      <td class="input-cell">Did you finish the report yet?</td>
+      <td class="">I still have a lot <span class="flag-answered">ANSWERED</span></td>
+      <td>1/2/1/4</td>
+      <td>2.0</td>
+      <td>175ms</td>
+      <td class="">Not yet, still working <span class="flag-answered">ANSWERED</span></td>
+      <td>1/3/1/4</td>
+      <td>2.3</td>
+      <td>476ms</td>
+      <td class="highlight-green">Still working on the final details <span class="flag-answered">ANSWERED</span></td>
+      <td>1/3/1/5</td>
+      <td>2.5</td>
+      <td>488ms</td>
+      <td style="color:#9333ea;font-weight:700">C</td>
+    </tr>
+<tr>
+      <td>63</td>
+      <td class="cat-cell"><span class="cat-badge">question_complete</span></td>
+      <td class="input-cell">How was your weekend?</td>
+      <td class="highlight-green">pretty chill just relaxed <span class="flag-answered">ANSWERED</span></td>
+      <td>1/3/1/5</td>
+      <td>2.5</td>
+      <td>186ms</td>
+      <td class="highlight-green">It was really relaxing <span class="flag-answered">ANSWERED</span></td>
+      <td>1/3/1/5</td>
+      <td>2.5</td>
+      <td>445ms</td>
+      <td class="">It was pretty relaxing, just hung out with <span class="flag-answered">ANSWERED</span></td>
+      <td>1/3/1/4</td>
+      <td>2.3</td>
+      <td>800ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>64</td>
+      <td class="cat-cell"><span class="cat-badge">question_complete</span></td>
+      <td class="input-cell">What are you doing for lunch?</td>
+      <td class="">I was thinking Subway <span class="flag-answered">ANSWERED</span></td>
+      <td>1/2/1/5</td>
+      <td>2.3</td>
+      <td>231ms</td>
+      <td class="highlight-green">Thinking about grabbing some <span class="flag-answered">ANSWERED</span></td>
+      <td>1/3/1/5</td>
+      <td>2.5</td>
+      <td>554ms</td>
+      <td class="">Thinking about grabbing a sandwich or maybe sushi <span class="flag-answered">ANSWERED</span></td>
+      <td>1/2/1/5</td>
+      <td>2.3</td>
+      <td>1191ms</td>
+      <td style="color:#16a34a;font-weight:700">B</td>
+    </tr>
+<tr>
+      <td>65</td>
+      <td class="cat-cell"><span class="cat-badge">question_complete</span></td>
+      <td class="input-cell">Can you send me the file?</td>
+      <td class="highlight-green">over email asap please</td>
+      <td>5/5/4/5</td>
+      <td>4.8</td>
+      <td>234ms</td>
+      <td class="">I'll send it now <span class="flag-answered">ANSWERED</span></td>
+      <td>1/3/1/5</td>
+      <td>2.5</td>
+      <td>544ms</td>
+      <td class="">I'll send it over in a minute <span class="flag-answered">ANSWERED</span></td>
+      <td>1/1/1/5</td>
+      <td>2.0</td>
+      <td>689ms</td>
+      <td style="color:#2563eb;font-weight:700">A</td>
+    </tr>
+<tr>
+      <td>66</td>
+      <td class="cat-cell"><span class="cat-badge">email_opening</span></td>
+      <td class="input-cell">Hi John, I hope this finds you well. I wanted to reach out because</td>
+      <td class="">I've been thinking about you</td>
+      <td>4/5/4/5</td>
+      <td>4.5</td>
+      <td>183ms</td>
+      <td class="highlight-green">we need to discuss the project deadline</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>570ms</td>
+      <td class="highlight-green">I have some updates on the project timeline</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>657ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>67</td>
+      <td class="cat-cell"><span class="cat-badge">email_opening</span></td>
+      <td class="input-cell">Dear team, Thank you for attending the meeting. As discussed, we need to</td>
+      <td class="highlight-green">finalize the project timeline</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>169ms</td>
+      <td class="highlight-green">submit the report by Friday</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>633ms</td>
+      <td class="highlight-green">follow up on the action items by end</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>620ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>68</td>
+      <td class="cat-cell"><span class="cat-badge">email_opening</span></td>
+      <td class="input-cell">Hey Sarah, Hope you're doing great! I just wanted to</td>
+      <td class="highlight-green">check in and see</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>168ms</td>
+      <td class="highlight-green">check in and see how</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>607ms</td>
+      <td class="highlight-green">check in and see how everything's going with</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>631ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>69</td>
+      <td class="cat-cell"><span class="cat-badge">email_opening</span></td>
+      <td class="input-cell">Good morning everyone, I'm writing to let you know that</td>
+      <td class="highlight-green">the office will be closed</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>222ms</td>
+      <td class="highlight-green">the meeting has been scheduled for</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>462ms</td>
+      <td class="highlight-green">the meeting has been rescheduled to tomorrow afternoon</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>986ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>70</td>
+      <td class="cat-cell"><span class="cat-badge">email_opening</span></td>
+      <td class="input-cell">Hi there, I saw your posting online and I'm interested in</td>
+      <td class="highlight-green">learning more about the opportunity</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>308ms</td>
+      <td class="highlight-green">learning more about the position</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>576ms</td>
+      <td class="highlight-green">learning more about the position details.</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>650ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>71</td>
+      <td class="cat-cell"><span class="cat-badge">email_closing</span></td>
+      <td class="input-cell">Please let me know if you have any questions. Looking forward to</td>
+      <td class="highlight-green">hearing back from you soon</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>173ms</td>
+      <td class="highlight-green">your reply soon</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>640ms</td>
+      <td class="highlight-green">hearing your feedback soon.</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>630ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>72</td>
+      <td class="cat-cell"><span class="cat-badge">email_closing</span></td>
+      <td class="input-cell">Thanks again for your help with this. I really appreciate</td>
+      <td class="highlight-green">everything you've done for me</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>191ms</td>
+      <td class="highlight-green">your support and understanding</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>394ms</td>
+      <td class="highlight-green">your support and understanding during this process</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1059ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>73</td>
+      <td class="cat-cell"><span class="cat-badge">email_closing</span></td>
+      <td class="input-cell">Let me know what you think. I'm happy to</td>
+      <td class="highlight-green">make any changes now</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>241ms</td>
+      <td class="highlight-green">help clarify anything</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>566ms</td>
+      <td class="highlight-green">discuss it further whenever you're free</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1075ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>74</td>
+      <td class="cat-cell"><span class="cat-badge">email_closing</span></td>
+      <td class="input-cell">I'll send over the documents by end of day. Please feel free to</td>
+      <td class="highlight-green">review and let me know</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>173ms</td>
+      <td class="highlight-green">reach out if you need anything</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>667ms</td>
+      <td class="highlight-green">reach out if you need anything else</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1207ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>75</td>
+      <td class="cat-cell"><span class="cat-badge">email_closing</span></td>
+      <td class="input-cell">Hope this helps! Don't hesitate to</td>
+      <td class="highlight-green">reach out to me</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>183ms</td>
+      <td class="highlight-green">reach out if you need</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1012ms</td>
+      <td class="highlight-green">reach out if you need anything else</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>608ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>76</td>
+      <td class="cat-cell"><span class="cat-badge">storytelling</span></td>
+      <td class="input-cell">So there I was, standing in the rain. The bus had already left and</td>
+      <td class="highlight-green">I was completely soaked now</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>187ms</td>
+      <td class="highlight-green">I was soaked and waiting for the next</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>658ms</td>
+      <td class="highlight-green">I was soaked to the bone, wishing I</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>960ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>77</td>
+      <td class="cat-cell"><span class="cat-badge">storytelling</span></td>
+      <td class="input-cell">She opened the door slowly and peeked inside. The room was</td>
+      <td class="highlight-green">completely empty except for shadows</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>204ms</td>
+      <td class="highlight-green">dark and silent, with shadows lurking</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>405ms</td>
+      <td class="highlight-green">dimly lit, with shadows dancing on the walls</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>707ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>78</td>
+      <td class="cat-cell"><span class="cat-badge">storytelling</span></td>
+      <td class="input-cell">We drove for hours without stopping. The sun was setting and</td>
+      <td class="highlight-green">we finally reached the mountains</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>180ms</td>
+      <td class="highlight-green">the sky turned a beautiful shade</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>676ms</td>
+      <td class="highlight-green">the sky turned a fiery orange, casting long</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>742ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>79</td>
+      <td class="cat-cell"><span class="cat-badge">storytelling</span></td>
+      <td class="input-cell">He picked up the phone and stared at the message. It said</td>
+      <td class="highlight-green">&quot;we need to talk now&quot;</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>252ms</td>
+      <td class="highlight-green">&quot;Call me when you're free&quot;</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>428ms</td>
+      <td class="highlight-green">&quot;Meet me at the usual spot&quot;</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>659ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>80</td>
+      <td class="cat-cell"><span class="cat-badge">storytelling</span></td>
+      <td class="input-cell">The old house at the end of the street always gave me</td>
+      <td class="highlight-green">the chills as a kid</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>178ms</td>
+      <td class="highlight-green">creepy vibes late at night</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>502ms</td>
+      <td class="highlight-green">creepy vibes whenever I passed by</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>483ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>81</td>
+      <td class="cat-cell"><span class="cat-badge">opinion</span></td>
+      <td class="input-cell">I think the new policy is actually fair because it takes into account</td>
+      <td class="highlight-green">the needs of everyone involved</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>173ms</td>
+      <td class="highlight-green">everyone's needs and concerns</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>450ms</td>
+      <td class="highlight-green">everyone's needs and circumstances more effectively</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>501ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>82</td>
+      <td class="cat-cell"><span class="cat-badge">opinion</span></td>
+      <td class="input-cell">Honestly I don't understand why people still</td>
+      <td class="highlight-green">use plastic bags and straws</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>176ms</td>
+      <td class="highlight-green">wait in line for hours</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>453ms</td>
+      <td class="highlight-green">think that way when it's so obvious</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>631ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>83</td>
+      <td class="cat-cell"><span class="cat-badge">opinion</span></td>
+      <td class="input-cell">The best part about working remotely is</td>
+      <td class="highlight-green">having more time to myself</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>249ms</td>
+      <td class="highlight-green">being able to work from anywhere</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>546ms</td>
+      <td class="highlight-green">being able to set my own schedule and</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>589ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>84</td>
+      <td class="cat-cell"><span class="cat-badge">opinion</span></td>
+      <td class="input-cell">In my opinion the biggest problem with social media is</td>
+      <td class="highlight-green">how it affects mental health</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>177ms</td>
+      <td class="highlight-green">the spread of misinformation and</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>568ms</td>
+      <td class="highlight-green">the way it makes people compare themselves</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>403ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>85</td>
+      <td class="cat-cell"><span class="cat-badge">opinion</span></td>
+      <td class="input-cell">I feel like this generation is actually more</td>
+      <td class="highlight-green">open minded and accepting</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>171ms</td>
+      <td class="highlight-green">connected than ever before</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>590ms</td>
+      <td class="highlight-green">aware of social issues than before</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>965ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>86</td>
+      <td class="cat-cell"><span class="cat-badge">instruction_giving</span></td>
+      <td class="input-cell">First preheat the oven to 350. Then take the</td>
+      <td class="highlight-green">baking dish out of</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>172ms</td>
+      <td class="highlight-green">batter and pour it into</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>558ms</td>
+      <td class="highlight-green">batter and pour it into the pan evenly.</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>903ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>87</td>
+      <td class="cat-cell"><span class="cat-badge">instruction_giving</span></td>
+      <td class="input-cell">To get to my house, take the highway north. After the second exit</td>
+      <td class="highlight-green">take a left turn</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>167ms</td>
+      <td class="highlight-green">turn left onto Elm Street</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>480ms</td>
+      <td class="highlight-green">turn left and follow the signs to the</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>677ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>88</td>
+      <td class="cat-cell"><span class="cat-badge">instruction_giving</span></td>
+      <td class="input-cell">Make sure you save the file first. Then click on</td>
+      <td class="">the save button afterwards</td>
+      <td>4/5/4/5</td>
+      <td>4.5</td>
+      <td>170ms</td>
+      <td class="">the save icon to secure</td>
+      <td>4/5/4/5</td>
+      <td>4.5</td>
+      <td>394ms</td>
+      <td class="highlight-green">the save button to confirm it's stored properly</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>667ms</td>
+      <td style="color:#9333ea;font-weight:700">C</td>
+    </tr>
+<tr>
+      <td>89</td>
+      <td class="cat-cell"><span class="cat-badge">instruction_giving</span></td>
+      <td class="input-cell">Start by washing your hands. Next you'll want to</td>
+      <td class="highlight-green">sanitize the entire kitchen</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>214ms</td>
+      <td class="highlight-green">dry them thoroughly with a towel</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>552ms</td>
+      <td class="highlight-green">make sure they're dry before applying lotion</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>410ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>90</td>
+      <td class="cat-cell"><span class="cat-badge">instruction_giving</span></td>
+      <td class="input-cell">Turn left at the light and then go straight until you see</td>
+      <td class="highlight-green">the big red building</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>187ms</td>
+      <td class="highlight-green">the gas station on your right</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>584ms</td>
+      <td class="highlight-green">the big oak tree on the corner</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>674ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>91</td>
+      <td class="cat-cell"><span class="cat-badge">reaction</span></td>
+      <td class="input-cell">Wait what?! I didn't know that was possible. How did they</td>
+      <td class="highlight-green">even manage to pull it off</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>176ms</td>
+      <td class="highlight-green">manage to pull it off</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>474ms</td>
+      <td class="highlight-green">manage to pull it off so smoothly</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>687ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>92</td>
+      <td class="cat-cell"><span class="cat-badge">reaction</span></td>
+      <td class="input-cell">No way! That's insane. I can't believe they actually</td>
+      <td class="highlight-green">let someone do that</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>208ms</td>
+      <td class="highlight-green">did it without any issues</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>595ms</td>
+      <td class="highlight-green">did that without telling anyone</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>576ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>93</td>
+      <td class="cat-cell"><span class="cat-badge">reaction</span></td>
+      <td class="input-cell">Oh my god are you serious?! That's so</td>
+      <td class="">crazy I don't believe</td>
+      <td>5/5/4/5</td>
+      <td>4.8</td>
+      <td>176ms</td>
+      <td class="highlight-green">crazy I can't believe</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>564ms</td>
+      <td class="highlight-green">crazy, I can't believe it either</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1066ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>94</td>
+      <td class="cat-cell"><span class="cat-badge">reaction</span></td>
+      <td class="input-cell">Whoa I did not see that coming. What happened</td>
+      <td class="highlight-green">after the last argument</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>177ms</td>
+      <td class="highlight-green">next? It was unexpected</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>414ms</td>
+      <td class="">I guess I wasn't expecting it either <span class="flag-answered">ANSWERED</span></td>
+      <td>1/3/1/5</td>
+      <td>2.5</td>
+      <td>752ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>95</td>
+      <td class="cat-cell"><span class="cat-badge">reaction</span></td>
+      <td class="input-cell">Haha that's hilarious! I love how she</td>
+      <td class="highlight-green">can make anyone laugh</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>166ms</td>
+      <td class="highlight-green">always finds a way to surprise</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>597ms</td>
+      <td class="highlight-green">always finds a way to make everything funnier</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>709ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>96</td>
+      <td class="cat-cell"><span class="cat-badge">apology</span></td>
+      <td class="input-cell">I'm really sorry about yesterday. I didn't mean to</td>
+      <td class="highlight-green">hurt your feelings so badly</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>174ms</td>
+      <td class="highlight-green">hurt your feelings or upset you</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>536ms</td>
+      <td class="highlight-green">cause any trouble or upset you.</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1256ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>97</td>
+      <td class="cat-cell"><span class="cat-badge">apology</span></td>
+      <td class="input-cell">I owe you an apology. I shouldn't have</td>
+      <td class="highlight-green">yelled at you like that</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>206ms</td>
+      <td class="highlight-green">said those things yesterday</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>385ms</td>
+      <td class="highlight-green">said what I did earlier, it was wrong</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>636ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>98</td>
+      <td class="cat-cell"><span class="cat-badge">apology</span></td>
+      <td class="input-cell">My bad, I totally forgot about our plans. I was</td>
+      <td class="highlight-green">so caught up with work</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>176ms</td>
+      <td class="highlight-green">caught up with work</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>384ms</td>
+      <td class="highlight-green">caught up with work and lost track of</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1257ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>99</td>
+      <td class="cat-cell"><span class="cat-badge">apology</span></td>
+      <td class="input-cell">I feel terrible about what happened. I wish I could</td>
+      <td class="highlight-green">go back in time now</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>181ms</td>
+      <td class="highlight-green">turn back time and fix</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>697ms</td>
+      <td class="highlight-green">take back everything and fix it</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>593ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>100</td>
+      <td class="cat-cell"><span class="cat-badge">apology</span></td>
+      <td class="input-cell">Sorry for the late reply, I was caught up with</td>
+      <td class="highlight-green">work and didn't have</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>204ms</td>
+      <td class="highlight-green">work and other commitments</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>461ms</td>
+      <td class="highlight-green">some urgent work that couldn't wait</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>978ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>101</td>
+      <td class="cat-cell"><span class="cat-badge">gratitude</span></td>
+      <td class="input-cell">Thank you so much for helping with the move. I really couldn't have</td>
+      <td class="">done it without your guys</td>
+      <td>5/4/4/5</td>
+      <td>4.5</td>
+      <td>187ms</td>
+      <td class="highlight-green">done it without your support</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>501ms</td>
+      <td class="highlight-green">done it without your support and patience</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>705ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>102</td>
+      <td class="cat-cell"><span class="cat-badge">gratitude</span></td>
+      <td class="input-cell">I really appreciate you taking the time to</td>
+      <td class="highlight-green">help me with this project</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>176ms</td>
+      <td class="highlight-green">help me with this project</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>443ms</td>
+      <td class="highlight-green">help me out with this project</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>465ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>103</td>
+      <td class="cat-cell"><span class="cat-badge">gratitude</span></td>
+      <td class="input-cell">You've been so kind throughout this whole process. I just wanted to</td>
+      <td class="highlight-green">express my gratitude sincerely</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>171ms</td>
+      <td class="highlight-green">thank you for your support and patience</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>448ms</td>
+      <td class="highlight-green">say thank you for all your support and</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>1020ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>104</td>
+      <td class="cat-cell"><span class="cat-badge">gratitude</span></td>
+      <td class="input-cell">Thanks for always being there for me. It means</td>
+      <td class="highlight-green">a lot to me</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>160ms</td>
+      <td class="highlight-green">a lot more than you know</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>630ms</td>
+      <td class="highlight-green">a lot more than you know</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>678ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr>
+<tr>
+      <td>105</td>
+      <td class="cat-cell"><span class="cat-badge">gratitude</span></td>
+      <td class="input-cell">I'm so grateful for everything you've done. Without your help I</td>
+      <td class="highlight-green">would be lost right now</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>207ms</td>
+      <td class="highlight-green">wouldn't have made it through</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>561ms</td>
+      <td class="highlight-green">don't know where I would be right now</td>
+      <td>5/5/5/5</td>
+      <td>5.0</td>
+      <td>654ms</td>
+      <td style="color:#666;font-weight:700">Tie</td>
+    </tr></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+function filterTable() {
+  const cat = document.getElementById("catFilter").value.toLowerCase();
+  const win = document.getElementById("winFilter").value.toLowerCase();
+  const flag = document.getElementById("flagFilter").value.toLowerCase();
+  const search = document.getElementById("searchBox").value.toLowerCase();
+  const rows = document.querySelectorAll("#mainTable tbody tr");
+  rows.forEach(r => {
+    const cells = r.querySelectorAll("td");
+    const rowCat = cells[1]?.textContent?.toLowerCase() || "";
+    const lastCell = cells[cells.length - 1]?.textContent?.trim().toLowerCase() || "";
+    const rowInput = cells[2]?.textContent?.toLowerCase() || "";
+    const allText = r.textContent?.toLowerCase() || "";
+    let flagMatch = true;
+    if (flag === "answered") flagMatch = allText.includes("answered");
+    if (flag === "long") flagMatch = allText.includes("long");
+    if (flag === "repeat") flagMatch = allText.includes("repeat");
+    let winMatch = true;
+    if (win) {
+      if (win === "tie") winMatch = lastCell === "tie";
+      else winMatch = lastCell.includes(win.replace("v_a_llama_b","a").replace("v_b_nano_b","b").replace("v_c_nano_custom","c"));
+    }
+    const show = (!cat || rowCat.includes(cat)) && winMatch && flagMatch && (!search || rowInput.includes(search));
+    r.style.display = show ? "" : "none";
+  });
+}
+
+function sortTable(th) {
+  const table = document.getElementById("mainTable");
+  const tbody = table.querySelector("tbody");
+  const rows = Array.from(tbody.querySelectorAll("tr"));
+  const idx = Array.from(th.parentNode.children).indexOf(th);
+  const dir = th.dataset.dir === "asc" ? "desc" : "asc";
+  th.dataset.dir = dir;
+  rows.sort((a, b) => {
+    let av = a.querySelectorAll("td")[idx]?.textContent?.trim() || "";
+    let bv = b.querySelectorAll("td")[idx]?.textContent?.trim() || "";
+    const an = parseFloat(av), bn = parseFloat(bv);
+    if (!isNaN(an) && !isNaN(bn)) return dir === "asc" ? an - bn : bn - an;
+    return dir === "asc" ? av.localeCompare(bv) : bv.localeCompare(av);
+  });
+  rows.forEach(r => tbody.appendChild(r));
+}
+</script>
+</body>
+</html>
